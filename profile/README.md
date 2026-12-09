@@ -5,6 +5,8 @@ Bibliotecas e ferramentas que poupam trabalho sem tirar o controle de quem desen
 
 [Português](#sobre-a-haldris) · [English](#english) · [Repositórios](https://github.com/orgs/Haldris/repositories) · [NuGet](https://www.nuget.org/profiles/Haldris)
 
+**[Guia de marca e downloads / Brand guide](https://github.com/Haldris/.github)**
+
 ## Sobre a Haldris
 
 A Haldris é uma marca de engenharia de software com foco em bibliotecas e ferramentas para desenvolvedores, especialmente no ecossistema .NET. A ideia é resolver problemas recorrentes em componentes pequenos o suficiente para serem compreendidos, testados e adotados sem obrigar uma equipe a trocar sua arquitetura.

@@ -1,0 +1,17 @@
+:root {
+  --haldris-color-symbol-green: #008751;
+  --haldris-color-symbol-blue: #005DA4;
+  --haldris-color-symbol-amber: #F9A825;
+  --haldris-color-symbol-light-green: #4CAF50;
+  --haldris-color-ink: #1A222D;
+  --haldris-color-signature: #707985;
+  --haldris-color-primary: #00623F;
+  --haldris-color-deep: #12271F;
+  --haldris-color-tint: #E1F3EA;
+  --haldris-color-accent: #F9A825;
+  --haldris-color-paper: #FFFFFF;
+  --haldris-font-ui: system-ui, "Segoe UI", sans-serif;
+  --haldris-font-code: ui-monospace, Consolas, monospace;
+  --haldris-space: 8px;
+  --haldris-motion: 600ms;
+}

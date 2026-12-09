@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="694 140 260 260" role="img" aria-labelledby="title desc">
+  <title id="title">HALDRIS — Monograma</title>
+  <desc id="desc">Símbolo vetorial da HALDRIS.</desc>
+<g id="monograma" transform="translate(690 140) scale(0.333333333333)">
+  <path fill="#008751" d="M 92 41 H 244 C 264 41 280 57 280 77 V 278 L 219 315 V 102 H 117 V 306 Q 117 309 121 312 L 172 344 L 115 379 L 77 356 Q 56 343 56 319 V 77 C 56 57 72 41 92 41 Z"/>
+  <path fill="#005DA4" d="M 563 41 H 715 C 735 41 751 57 751 77 V 318 Q 751 342 730 356 L 679 386 L 619 352 L 686 312 Q 690 309 690 305 V 102 H 587 V 315 L 526 278 V 77 C 526 57 543 41 563 41 Z"/>
+  <path fill="#008751" d="M 56 695 H 117 V 700 H 219 V 490 L 280 527 V 726 C 280 746 264 762 244 762 H 92 C 72 762 56 746 56 726 Z"/>
+  <path fill="#005DA4" d="M 526 527 L 587 490 V 700 H 690 V 497 Q 690 494 686 491 L 635 461 L 691 426 L 730 450 Q 751 463 751 488 V 726 C 751 746 735 762 715 762 H 563 C 543 762 526 746 526 726 Z"/>
+  <path fill="#F9A825" d="M 56 700 V 488 Q 56 463 78 450 L 385 262 Q 403 251 420 262 L 556 344 L 499 379 L 403 322 L 121 494 Q 117 497 117 501 V 700 Z"/>
+  <path fill="#4CAF50" d="M 251 461 L 309 426 L 403 484 L 621 351 L 679 386 L 420 543 Q 403 553 385 543 Z"/>
+</g>
+</svg>
